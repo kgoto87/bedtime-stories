@@ -71,3 +71,33 @@ p { margin: 0 0 1rem; }
   .download { width: 100%; }
   nav { gap: .6rem 1rem; }
 }
+
+/* v1.1: a quiet reading layout, and two clear ways to enjoy the collection. */
+.hero-actions { display: flex; flex-wrap: wrap; align-items: stretch; gap: .75rem; }
+.download-secondary { background: transparent; color: var(--button); border: 1px solid var(--button); }
+.download-secondary:hover { background: #eee9dd; color: var(--button); }
+.story-row a.story-title { flex: 1; min-width: 0; text-decoration: underline; text-decoration-color: var(--rule); }
+.story-row a.story-title:hover { text-decoration-color: var(--ink); }
+.reader-main { max-width: 44rem; padding-block: 1.5rem 3.5rem; }
+.reader-back { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 1.7rem; font-size: .9rem; }
+.story-header h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); text-wrap: balance; }
+.story-reading-time { color: var(--muted); font-size: .9rem; }
+.story-illustration { margin: 1.5rem auto 2.2rem; width: min(100%, 28rem); }
+.story-illustration img { display: block; width: 100%; height: auto; }
+.story-text { font: clamp(1.2rem, 2.5vw, 1.4rem)/1.8 var(--serif); max-width: 65ch; }
+.story-text p { margin: 0 0 1.25em; }
+.reader-end { margin-top: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+.reader-end > .back { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; }
+.story-pagination { align-items: stretch; gap: 1rem; margin-top: 1rem; }
+.story-pagination a { display: flex; flex-direction: column; gap: .15rem; flex: 1 1 12rem; padding: .9rem 1rem; border: 1px solid var(--rule); border-radius: .25rem; color: var(--ink); min-height: 64px; }
+.story-pagination a:hover { background: #eee9dd; text-decoration: none; border-color: var(--muted); }
+.story-pagination .direction { font-size: .8rem; color: var(--muted); }
+.story-pagination .next { text-align: right; }
+.story-pagination .story-neighbour { font: 1.1rem/1.35 var(--serif); }
+.reader-all { display: inline-flex; align-items: center; min-height: 44px; margin-top: .6rem; }
+@media (max-width: 400px) {
+  .reader-main { padding-block: 1rem 2.5rem; }
+  .story-illustration { margin-block: 1rem 1.5rem; }
+  .hero-actions > a { width: 100%; }
+  .story-pagination .next { text-align: left; }
+}
