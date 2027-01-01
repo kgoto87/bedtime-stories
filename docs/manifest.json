@@ -1,0 +1,14 @@
+{
+  "title": "Thirty-Two Classic Bedtime Stories",
+  "input_revision": 3,
+  "input_revision_date": "2027-01-01",
+  "release_status": "approved_for_publication",
+  "story_count": 32,
+  "download": {
+    "path": "assets/thirty-two-classic-bedtime-stories.epub",
+    "bytes": 5000068,
+    "sha256": "02e3713f4cd1658afcddb2092b8367981eed3b576b4c9ba10dc6a5ee656ea8e7"
+  },
+  "version": "1.0",
+  "approval_date": "2027-01-01"
+}
