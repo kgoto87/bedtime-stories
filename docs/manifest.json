@@ -9,6 +9,10 @@
     "bytes": 5000068,
     "sha256": "02e3713f4cd1658afcddb2092b8367981eed3b576b4c9ba10dc6a5ee656ea8e7"
   },
-  "version": "1.0",
+  "version": "1.1",
+  "reader": {
+    "story_count": 32,
+    "entry": "stories/01.html"
+  },
   "approval_date": "2027-01-01"
 }
